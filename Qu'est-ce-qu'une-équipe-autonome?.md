@@ -16,7 +16,7 @@ La doctrine de Moltke consiste à donner un ordre plus proche de "empêchez l'en
 
 C'est pour ces motifs, notamment, qu'une équipe "autonome" est réputée plus efficace. Ce n'est pas parce qu'elle n'a pas de plan; ce n'est pas parce que les personnes qui la composent "font ce qu'elles veulent" et que c'est plus amusant comme ça. C'est tout simplement parce qu'entre la planification et l'exécution sur le terrain, la réalité peut avoir changé - ou des circonstances similaires à la gabare vont se présenter - et que ceux qui en sont les plus proches ont en main les informations pour prendre les bonnes décisions.
 
-L'application de cette distinction aux projets numériques de l'Etat est évidente. Le champ  de bataille est constitué des désirs des usagers, qu'il s'agit de conquérir (rappelez-vous les conclusions de notre précédent voyage à Brasilia). Ce champ de bataille est éminemment soumis au "Nebel des Krieges", cette incertitude qu'évoquait Clausewitz dans son traité De la Guerre.
+L'application de cette distinction aux projets numériques de l'Etat est évidente. Le champ  de bataille est constitué des désirs des usagers, qu'il s'agit de conquérir (voir à ce sujet les conclusions d'un précédent billet invitant à visiter [Brasilia](http://etatplateforme.modernisation.gouv.fr/actualite/concevoir-les-services-autrement-cest-penser-les-projets-differemment)). Ce champ de bataille est éminemment soumis au "Nebel des Krieges", cette incertitude qu'évoquait Clausewitz dans son traité De la Guerre.
 
 Une équipe vraiment autonome pourra ainsi explorer le terrain - rencontrer les usagers concernés, par exemple - et anticiper ce qui peut faciliter ou au contraire saborder la mission.
 
