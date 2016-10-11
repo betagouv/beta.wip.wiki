@@ -6,4 +6,8 @@ Des membres de l'Incubateur vous livrent - en un paragraphe chacun - leur vision
 
 J'aime bien cette définition qu'en donne Tom Loosemore, qui a contribué à la création de GDS: "Le numérique, ça consiste à appliquer la culture, les pratiques, les processus et les technologies de l'ère Internet pour satisfaire des exigences plus élevées du public." Concrètement ce qu'attend "le public" c'est une expérience à la hauteur d'Amazon ou de Netflix: une expérience sans friction, fortement personnalisée, et des délais raccourcis au maximum.
 
+## Mauko
+
+Le numérique est fondamentalement un vecteur d'inclusion et d'accès aux services jadis réservés à celles et ceux capables de décrypter les méandres du fonctionnement de l'administration et des expériences de service qui galèrent à se rendre plus « user-friendly » puis devenant un vrai facteur de non-recours aux droits, voire de marginalisation et de stigmatisation.
+
 ## ...
