@@ -1,0 +1,4 @@
+- Hosted licence checker based on https://github.com/franciscop/ianal
+- Hosted anonymity checker (cf. sgmap/retraite history)
+- Apply https://www.sitespeed.io
+- GPG everywhere, sign tags with it.
