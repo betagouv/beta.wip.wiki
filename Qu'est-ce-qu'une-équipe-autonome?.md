@@ -20,6 +20,6 @@ L'application de cette distinction aux projets numériques de l'Etat est éviden
 
 Une équipe vraiment autonome pourra ainsi explorer le terrain - rencontrer les usagers concernés, par exemple - et anticiper ce qui peut faciliter ou au contraire saborder la mission.
 
-On profitera donc à donner, non pas des directives tactiques détaillées ("Implémentez un écran permettant à l'usager de renseigner son nom et son adresse, ainsi que celle de son établissement scolaire, puis persistez ces données dans une base relationnelle") mais un énoncé succinct de l'enjeu stratégique: "Il s'agit de faciliter l'accès des lycéens aux bourses des collèges". Sous-entendu: "et peu importent les moyens, débrouillez-vous".
+On profitera donc à donner, non pas des directives tactiques détaillées ("Implémentez un écran permettant à l'usager de renseigner son nom et son adresse, ainsi que celle de son établissement scolaire, puis persistez ces données dans une base relationnelle") mais un énoncé succinct de l'enjeu stratégique: "Il s'agit de faciliter l'accès des élèves aux bourses des collèges". Sous-entendu: "et peu importent les moyens, débrouillez-vous".
 
 Le "cahier des charges" détaillé (et coûteux à établir) est le représentant d'une doctrine projet obsolète. Il est temps de le reconnaitre, et de le remplacer par des escouades autonomes et efficaces.
