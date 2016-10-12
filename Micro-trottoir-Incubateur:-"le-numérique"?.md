@@ -10,4 +10,8 @@ J'aime bien cette définition qu'en donne Tom Loosemore, qui a contribué à la 
 
 Le numérique est fondamentalement un vecteur d'inclusion et d'accès aux services jadis réservés à celles et ceux capables de décrypter les méandres du fonctionnement de l'administration et des expériences de service qui galèrent à se rendre plus « user-friendly » puis devenant un vrai facteur de non-recours aux droits, voire de marginalisation et de stigmatisation.
 
+## Christophe
+
+Un produit numérique permet de libérer du temps à celui ou celle qui va l'utiliser. Il délègue à la machine des activités pour lesquelles un être humain n'a pas de valeur ajoutée.
+
 ## ...
