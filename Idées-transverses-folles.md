@@ -2,3 +2,4 @@
 - Hosted anonymity checker (cf. sgmap/retraite history)
 - Apply https://www.sitespeed.io
 - GPG everywhere, sign tags with it.
+- Portes ouvertes mensuelles.
