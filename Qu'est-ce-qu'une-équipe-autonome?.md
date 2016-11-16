@@ -1,12 +1,14 @@
-"Aucun plan ne survit au premier contact avec l'ennemi."
+Une Startup d'Etat est "une équipe de 2 à 4 personnes financée par une administration et totalement autonome"... Mais qu'entend-on exactement par "autonome", et pourquoi est-ce important ?
 
-Citation célèbre que nous devons au general Moltke l'Ancien: nous sommes dans un contexte militaire. Ce qui est amusant, c'est que comme beaucoup de citations, elle est utilisée pour justifier un peut tout et n'importe quoi.
+Pour l'illustrer, un bref détour est nécessaire. Les débats autours de la manière de mener les projets de développement informatiques s'organisent souvent autour de la notion de "méthode" : c'est ainsi qu'on parle de "méthode agile", en l'opposant à d'autres dénommées "cycle en V". L'une s'appuierait sur la notion de "backlog", un découpage des tâches à effectuer souvent réifié sous la forme de Post-Its, l'autre sur le "cahier des charges", un classique document Word. L'une mobilise un rôle de "scrum master" alors que l'autre confère des responsabilités similaires à un "chef de projet".
 
-On imagine facilement une équipe se réclamant de "l'agilité" et utilisant cette citation pour justifier de ne pas avoir de planning. Ce serait sans doute une grossière erreur. La même citation est souvent utilisée en préambule d'un autre discours, qui dit "Le plan (l'objet) est sans importance, mais la planification (l'activité) est capitale."
+Le problème est que des différences superficielles de méthode, tout en suscitant quantité de débats, de formations, de conférences... peuvent masquer le plus important: jusqu'ici, nous observons très peu de changement dans la **doctrine** appliquée à la conduite des projets informatiques, au sens d'une doctrine militaire ou de commandement.
 
-L'un comme l'autre font peu de cas du contexte d'origine de la citation: une doctrine militaire bien précise connue en anglais sous le nom "Mission Style tactics", ou "Auftragstaktik" en allemand.
+Cette doctrine encore quasi-universelle est la suivante: la réflexion et la planification sont le domaine exclusif des décideurs et des métiers qui leur sont associés (généralement "maîtrise d'ouvrage"). Tels des généraux, ils étudient le terrain sur lequel on livrera bataille, et fournissent aux fantassins un ordre de mission précis que ces derniers n'ont plus qu'à exécuter. L'exécution compétente des ordres transmis garantira le succès de l'opération.
 
-La clé de cette doctrine est l'observation suivante: des troupes sur le terrain auront toujours une information tactique plus complète et plus récente que les généraux qui ont rédigé leurs ordres de mission.
+Dans le domaine militaire, cette doctrine fut pourtant remise en cause dès le 19è siècle par le maréchal prussien Helmuth von Moltke "l'Ancien", qui lui préféra celle connue sous le nom "Auftragstaktik" en allemand ("Mission Style tactics" en anglais). On la résume souvent par un aphorisme: "Aucun plan ne survit au premier contact avec l'ennemi."
+
+La clé de cette doctrine est l'observation suivante: **des troupes sur le terrain auront toujours une information tactique plus complète et plus récente que les généraux qui ont rédigé leurs ordres de mission**.
 
 Imaginez une escouade (15 soldats), dépêchée sur le terrain avec l'intention d'empêcher un ennemi d'investir un village qui constitue une position stratégique. Un pont qui permet de franchir une rivière donne accès au village. L'escouade prend position; en longeant la rivière, assez loin en amont, elle repère sur la berge une gabare - une barge à fond plat...
 
@@ -16,10 +18,8 @@ La doctrine de Moltke consiste à donner un ordre plus proche de "empêchez l'en
 
 C'est pour ces motifs, notamment, qu'une équipe "autonome" est réputée plus efficace. Ce n'est pas parce qu'elle n'a pas de plan; ce n'est pas parce que les personnes qui la composent "font ce qu'elles veulent" et que c'est plus amusant comme ça. C'est tout simplement parce qu'entre la planification et l'exécution sur le terrain, la réalité peut avoir changé - ou des circonstances similaires à la gabare vont se présenter - et que ceux qui en sont les plus proches ont en main les informations pour prendre les bonnes décisions.
 
-L'application de cette distinction aux projets numériques de l'Etat est évidente. Le champ  de bataille est constitué des désirs des usagers, qu'il s'agit de conquérir (voir à ce sujet les conclusions d'un précédent billet invitant à visiter [Brasilia](http://etatplateforme.modernisation.gouv.fr/actualite/concevoir-les-services-autrement-cest-penser-les-projets-differemment)). Ce champ de bataille est éminemment soumis au "Nebel des Krieges", cette incertitude qu'évoquait Clausewitz dans son traité De la Guerre.
+Transposons cette distinction aux projets numériques de l'administration : on profitera à donner, non pas des directives tactiques détaillées ("Implémentez une application Web dotée d'une fonction d'identification, du choix d'un établissement scolaire et permettant de joindre à une demande un justificatif fiscal") mais un énoncé succinct de l'enjeu stratégique : "Il s'agit de faciliter l'accès des lycéens aux bourses des collèges". Sous-entendu : "et peu importent les moyens, débrouillez-vous".
 
 Une équipe vraiment autonome pourra ainsi explorer le terrain - rencontrer les usagers concernés, par exemple - et anticiper ce qui peut faciliter ou au contraire saborder la mission.
 
-On profitera donc à donner, non pas des directives tactiques détaillées ("Implémentez un écran permettant à l'usager de renseigner son nom et son adresse, ainsi que celle de son établissement scolaire, puis persistez ces données dans une base relationnelle") mais un énoncé succinct de l'enjeu stratégique: "Il s'agit de faciliter l'accès des élèves aux bourses des collèges". Sous-entendu: "et peu importent les moyens, débrouillez-vous".
-
-Le "cahier des charges" détaillé (et coûteux à établir) est le représentant d'une doctrine projet obsolète. Il est temps de le reconnaitre, et de le remplacer par des escouades autonomes et efficaces.
+Le "cahier des charges" détaillé (et coûteux à établir) n'a rien à envier à un "backlog" constitué à l'avance par une "maîtrise d'ouvrage" qui ne verra jamais le terrain: tous deux représentent une doctrine projet obsolète. Il est temps de le reconnaitre, et de les remplacer par des escouades autonomes et efficaces.
