@@ -3,3 +3,5 @@
 - Apply https://www.sitespeed.io
 - GPG everywhere, sign tags with it.
 - Portes ouvertes mensuelles.
+- Système de parrainage (_stewardship_) pour faciliter l'entrée des nouvelles et nouveaux.
+- Bot conversationnel de bienvenue (cf. [Dolores Landingham](https://github.com/18F/dolores-landingham-slack-bot)).
