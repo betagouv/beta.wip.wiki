@@ -1,0 +1,8 @@
+- Définition(s)
+- Good : Idée en réponse aux consultants qui n'ont pas le goût de faire.
+- Good : elle permet de sortir du bâtiment, écouter les usagers, etc.
+- Inconvénients : incite à ignorance, puis rend difficile l'amélioration réflexive. Exemple quote Deming.
+- Inconvénients : reproduit une pensée hégémonique (pensée par autrui). Exemple : déterminisme technologique.
+- Donc pensé oppressive.
+- Praxis : aller-retour constant entre la théorie et l'action, se nourrissant l'une à l'autre, véritable action transformatrice.
+- Praxis comme condition d'un numérique qui se veut émancipateur.
