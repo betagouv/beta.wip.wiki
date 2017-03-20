@@ -10,7 +10,7 @@ owner: DINSIC/SGMAP
 ---
 ```
 
-Mission: mettre en relation les incubateurs d'Etat et les équipes de futures Startups: intrapreneurs, développeurs et artisans du numérique, et leurs soutiens actifs, qualifiés par leurs compétences dans leurs domaines respectifs et leur enthousiasme pour les principes de cette action.
+Mettre en relation les incubateurs d'Etat et les équipes de futures Startups: intrapreneurs, développeurs et artisans du numérique, et leurs soutiens actifs, qualifiés par leurs compétences dans leurs domaines respectifs et leur enthousiasme pour les principes de cette action.
 
 > Les grilles de la fonction publique, qui ont été inventées pour la protéger de
 > l’arbitraire et des intérêts particuliers, tiennent malheureusement trop souvent
