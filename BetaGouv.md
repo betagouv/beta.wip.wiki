@@ -10,7 +10,7 @@ owner: DINSIC/SGMAP
 ---
 ```
 
-Mettre en relation les incubateurs d'Etat et les équipes de futures Startups: intrapreneurs, développeurs et artisans du numérique, et leurs soutiens actifs, qualifiés par leurs compétences dans leurs domaines respectifs et leur enthousiasme pour les principes de cette action.
+Mettre en relation les acteurs des futures Startups d'Etat: intrapreneurs, développeurs et artisans du numérique, et leurs soutiens actifs, qualifiés par leurs compétences dans leurs domaines respectifs et leur enthousiasme pour les principes de cette action.
 
 > Les grilles de la fonction publique, qui ont été inventées pour la protéger de
 > l’arbitraire et des intérêts particuliers, tiennent malheureusement trop souvent
@@ -22,8 +22,7 @@ Mettre en relation les incubateurs d'Etat et les équipes de futures Startups: i
 > d’expérimentation, de tolérer une dose d’erreur, de récompenser le succès.
 
 Le site beta.gouv.fr a pour objectif de créer un flux de contacts qualifiés. A cette fin,
-- il présente à tous les publics les principes de l'action des incubateurs d'Etat et cherche à répondre autant que faire se peut aux questions qui nous sont les plus fréquemment posées;
-- il propose des canaux de contacts ciblés selon les populations concernées: les futurs intrapreneurs sont invités à déposer une fiche produit, les futurs équipiers sont prévenus par la publication d'offres de recrutement, les autres personnes intéressées par notre action peuvent laisser leur adresse mail pour recevoir une newsletter;
-- il présente la composition actuelle et passée de notre communauté.
+- il présente à tous les publics notre communauté et les principes de l'action des incubateurs d'Etat, et cherche à répondre autant que faire se peut aux questions qui nous sont les plus fréquemment posées;
+- il propose des canaux de contacts ciblés selon les populations concernées: les futurs intrapreneurs sont invités à déposer une fiche produit, les futurs équipiers sont prévenus par la publication d'offres de recrutement, les autres personnes intéressées par notre action peuvent laisser leur adresse mail pour recevoir une newsletter.
 
 Le "backoffice" ou secrétariat automatisé vise à fluidifier les échanges de nos membres, une fois recruté.e.s, avec l'environnement administratif et entre eux.
