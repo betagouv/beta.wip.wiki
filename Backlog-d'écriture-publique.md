@@ -16,6 +16,7 @@ Tentative de recensement des sujets qui pourraient faire l'objet de billets sur 
 - le débat interne entre les "pragmatiques" et les partisans de "dégoogliser" Internet, voire les limites entre pragmatisme et numérique critique
 - comment nous gérons nos propres infrastructures de manière Agile
 - une restitution de l'exercice "L'incubateur à la une en 2020"
+- restitution du grand séminaire
 - nos espoirs et nos ambitions
 - nos doutes et nos fragilités...
 - La différence service (= besoin + porteur), produit (+ technique) et projet (+ temporalité).
