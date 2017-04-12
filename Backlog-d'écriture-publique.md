@@ -1,7 +1,9 @@
 Tentative de recensement des sujets qui pourraient faire l'objet de billets sur un blog de l'Incubateur:
 
 - nos réflexions sur le Lean Canvas dans l'administration
-- notre façon de mener des tests et entretiens utilisateurs
+- nos réflexions sur le Mission Model Canvas dans l'administration
+- notre façon de mener des tests et entretiens utilisateurs, voire TU/EU en mode guérilla
+- utilisation de jobs-to-be-done, job-stories, etc. pour spécs orientées irritant usager
 - les qualités du design "numérique" de nos produits et services
 - que ferions-nous pour "[redesigner](https://github.com/Morendil/Hussar/wiki/Atelier-%22Remaquettage-Impertinent%22)" des sites administratifs vilains ou emblématiques?
 - le rôle que jouent les tiers lieux (NUMA, Mutinerie, Superpublic...) dans l'activité de l'incubateur
@@ -11,7 +13,7 @@ Tentative de recensement des sujets qui pourraient faire l'objet de billets sur 
 - notre utilisation de GitHub et l'approche "ouvert par défaut"
 - comment nous prenons des décisions au sein de l'incubateur et notre "auto-gestion"
 - comment nous percevons les phénomènes de schtroumpfisation de la société
-- le débat interne entre les "pragmatiques" et les partisans de "dégoogliser" Internet
+- le débat interne entre les "pragmatiques" et les partisans de "dégoogliser" Internet, voire les limites entre pragmatisme et numérique critique
 - comment nous gérons nos propres infrastructures de manière Agile
 - une restitution de l'exercice "L'incubateur à la une en 2020"
 - nos espoirs et nos ambitions
